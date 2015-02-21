@@ -1,6 +1,9 @@
 Welcome to the beltarray wiki!
 
 === resources ===
+
+http://raspberrypi.stackexchange.com/questions/9059/toggling-a-gpio-pin-set-as-output
+
 ---install raspberry debian----------
 from the post installer (raspi-config)
 enable ssh server
